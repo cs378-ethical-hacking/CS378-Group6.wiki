@@ -2,7 +2,7 @@
 
 ### Dream Team:
 * [Jeffrey Li](https://github.com/lijeffreytli)
-* [Tipp Umrod](https://github.com/tumrod)
+* [Tipparat Umrod](https://github.com/tumrod)
 * [Joel Henning](https://github.com/JoelHenn)
 * [Xinyi Wang](https://github.com/invalid-email-address)
 
