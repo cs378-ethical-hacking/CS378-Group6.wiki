@@ -1,0 +1,1 @@
+> **Disclaimer:** This technical report hosted on GitHub Wiki is for a series of educational projects for CS378: Ethical Hacking at the University of Texas at Austin with Chris Prosise in Spring 2016. Our goal was to create a simple tool "that automates some portion of the (network) assessment methodology."
