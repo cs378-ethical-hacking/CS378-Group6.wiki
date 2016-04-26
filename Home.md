@@ -4,7 +4,7 @@
 * [Jeffrey Li](https://github.com/lijeffreytli)
 * [Tipparat Umrod](https://github.com/tumrod)
 * [Joel Henning](https://github.com/JoelHenn)
-* [Xinyi Wang](https://github.com/invalid-email-address)
+* [Xinyi Wang](https://github.com/xywang9334)
 
 
 ### Tools Used:
