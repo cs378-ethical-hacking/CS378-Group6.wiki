@@ -1,4 +1,7 @@
 # Features
+
+This project is composed of three feature sets, facilitating the network landscaping/discovery process typically required.
+
 ### Feature 1: Comprehensive nmap scan
 ### Feature 2: SNMP/Finger
 ### Feature 3: User enumeration
