@@ -1,3 +1,8 @@
+# Development
+
+## Individual Development/Responsibilityies
+
+
 Since our tasks are highly modularized, we assigned one task to each person:
 
 * Tipp developed the script for snmpwalk
