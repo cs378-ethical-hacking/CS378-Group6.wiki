@@ -1,6 +1,5 @@
-# Development
-
-## Individual Development/Responsibilities
+# Development/Responsibilities
+Since our tasks are highly modularized, we assigned one task to each person:
 ### Tipparat Umrod
 ### Joel Henning
 ### Jeffrey Li
