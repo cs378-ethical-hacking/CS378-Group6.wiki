@@ -1,6 +1,8 @@
 # Features
 
-This project is composed of three feature sets, facilitating the network landscaping/discovery process typically required.
+The network assessment methodology can be roughly defined in the following steps: network discovery, host discovery, service discovery, host enumeration, service enumeration, network topology mapping, vulnerability testing, reporting, and remediation. Many of the initial steps of network assessment revolves around defining a baseline of operation, such as determining open/closed ports (which might lead to potential vulnerabilities/attacks on more vulnerable ports), banner grabbing (used to obtain additional information about a computer system or services running), OS guessing, or the system’s architecture, which we can define generically as “network footprinting”. 
+
+Footprinting the network is generally one of the first and primary concerns and actions taken during any vulnerability or network analysis/assessment. It provides information that can provide insight to any potential vulnerabilities on the system. Therefore, the primary use and development of our tool serves as means to automate this important subset of the network assessment methodology. This was accomplished through the use of various scripts to run commands and parse output as well as checking the results to find any potential vulnerable users on the network.
 
 ### Feature 1: Comprehensive nmap scan
 Landscaping/discovery tool that, given a range of IP addresses, 1) runs a comprehensive nmap scan and exports a PDF/excel doc (essentially indexing the data for easy-searching) of all available services/ports available along with any corresponding system information,
@@ -8,15 +10,3 @@ Landscaping/discovery tool that, given a range of IP addresses, 1) runs a compre
 ### Feature 2: SNMP/Finger
 
 ### Feature 3: User enumeration
-
-Landscaping/discovery tool that, given a range of IP addresses, 1) runs a comprehensive nmap scan and exports a PDF/excel doc (essentially indexing the data for easy-searching) of all available services/ports available along with any corresponding system information, 2) walks the snmp tree and parses for users/obtains additional user-information using finger, 3) utilizes metasploit and nessus to find any potential system vulnerabilities (also exported to PDF/excel).
-
-That is an ambitious project, it will work.  You may need to limit the
-scope of metasploit and nessus scans to complete the project. I don't want
-to see it just recreate a nessus scan in a more clumsy way in order to
-satisfy the technical requirements of the project.
-
-So one idea might be to do all of the steps through user enumeration as
-you describe below, and then run hydra against brute forceable services
-using enumerated and default usernames rather than messing with metasploit
-and nessus.
