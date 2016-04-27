@@ -1,6 +1,10 @@
 # Development
 
-## Individual Development/Responsibilityies
+## Individual Development/Responsibilities
+### Tipparat Umrod
+### Joel Henning
+### Jeffrey Li
+### Xinyi Wang
 
 
 Since our tasks are highly modularized, we assigned one task to each person:
