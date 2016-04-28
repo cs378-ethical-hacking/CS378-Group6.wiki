@@ -4,7 +4,7 @@
 * [Introduction](https://github.com/cs378-ethical-hacking/CS378-Group6/wiki/About#introduction)
 * [Features](https://github.com/cs378-ethical-hacking/CS378-Group6/wiki/About#features)
 * [Nmap Scan](https://github.com/cs378-ethical-hacking/CS378-Group6/wiki/About#comprehensive-nmap-scan)
-* [snmpwalk/finger]
+* [snmpwalk/finger](https://github.com/cs378-ethical-hacking/CS378-Group6/wiki/About#snmpfinger)
 * [User enumeration]
  4. [Development](https://github.com/cs378-ethical-hacking/CS378-Group6/wiki/Development)
  5. [Fin](https://github.com/cs378-ethical-hacking/CS378-Group6/wiki/Fin)
