@@ -7,9 +7,9 @@ The primary development and use of our tool serves as a means to automate this i
 # Features
 To accomplish our tool, we focused on three different parts of the footprinting process. We first began with a comprehensive nmap scan… blah blah blah, write more about the process. THIS IS THE INTRODUCTION!!!!
 
-### Feature 1: Comprehensive nmap scan
+### Comprehensive nmap scan
 
 
-### Feature 2: SNMP/Finger
+### SNMP/Finger
 
-### Feature 3: User enumeration
+### User enumeration
