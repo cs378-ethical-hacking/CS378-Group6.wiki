@@ -3,4 +3,5 @@
  3. [About](https://github.com/cs378-ethical-hacking/CS378-Group6/wiki/About)
  4. [Development](https://github.com/cs378-ethical-hacking/CS378-Group6/wiki/Development)
  5. [Fin](https://github.com/cs378-ethical-hacking/CS378-Group6/wiki/Fin)
+* [Complications](https://github.com/cs378-ethical-hacking/CS378-Group6/wiki/Fin#complications)
 * [Recommendations](https://github.com/cs378-ethical-hacking/CS378-Group6/wiki/Fin#recommendations)
