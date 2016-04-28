@@ -4,9 +4,8 @@ The network assessment methodology can be roughly defined by the following steps
 
 The primary development and use of our tool serves as a means to automate this important subset of the network assessment methodology. We noticed that many of the more modern and basic command lines tools used widely in industry practices (i.e. nmap, snmpwalk, finger) simply end up dumping all of the information to console. In practice, and depending on the thoroughness or options selected for the scan, the amount of data collected can be rather tedious to debug or analyze. Therefore, the primary purpose of our tool is to not only automate the process, but export the data to a series of readable-friendly formats such as PDF and sortable bootstrap tables.
 
-To accomplish our tool, we focused on three different parts of the footprinting process. We first began with a comprehensive nmap scan… blah blah blah, write more about the process. THIS IS THE INTRODUCTION!!!!
-
 # Features
+To accomplish our tool, we focused on three different parts of the footprinting process. We first began with a comprehensive nmap scan… blah blah blah, write more about the process. THIS IS THE INTRODUCTION!!!!
 
 ### Feature 1: Comprehensive nmap scan
 
