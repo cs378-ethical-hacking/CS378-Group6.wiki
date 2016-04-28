@@ -2,9 +2,9 @@
  2. [Tool Belt Dictionary](https://github.com/cs378-ethical-hacking/CS378-Group6/wiki/Tool-Belt-Dictionary)
  3. [About](https://github.com/cs378-ethical-hacking/CS378-Group6/wiki/About)
 * [Introduction](https://github.com/cs378-ethical-hacking/CS378-Group6/wiki/About#introduction)
-* [Nmap Scan]
-* [SNMP Walk/Finger]
-* [User enumeration]
+* [Features](https://github.com/cs378-ethical-hacking/CS378-Group6/wiki/About#features)
+** [SNMP Walk/Finger]
+** [User enumeration]
  4. [Development](https://github.com/cs378-ethical-hacking/CS378-Group6/wiki/Development)
  5. [Fin](https://github.com/cs378-ethical-hacking/CS378-Group6/wiki/Fin)
 * [Complications](https://github.com/cs378-ethical-hacking/CS378-Group6/wiki/Fin#complications)
