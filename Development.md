@@ -23,4 +23,4 @@ The python program requires a filename input. If you want to create a pdf file f
 ```
 python conver2PDF.py YOUR_NMAP_RESULT_FILE_NAME
 ```
-The program will parse the input from the nmap result file and output it to a pdf file called scanOutput
+The program will parse the input from the nmap result file and output it to a pdf file called scanOutput. Your nmap result file will be ideally pure text file as the input read it in and take it as strings
