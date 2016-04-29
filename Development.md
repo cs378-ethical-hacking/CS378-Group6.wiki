@@ -17,7 +17,7 @@ If the console output from snmpwalk is `Timeout`, we will bruteforcing the snmpw
 Step 1 required manually parsing the nmap output. Some of the most important headers (MAC Address, device type, port services, operating system details, etc) were selected from the scan. The headers and the associated values were then added to a dictionary which was then converted and written to a `.csv` file. The file was then taken in as an argument to the `csv_to_html' script and converted into an HTML bootstrap table (provides column/feature sorting).
 
 ### Xinyi Wang (export to PDF)
-* Xinyi piped the nmap result to PDF
+* Xinyi piped the nmap result to PDF <br>
 The program basically read in everything in a specific file with input stream and write words to a pdf.
 The python program requires a filename input. If you want to create a pdf file from using our pdf convert tool, do the following 
 ```
