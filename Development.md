@@ -18,3 +18,9 @@ Step 1 required manually parsing the nmap output. Some of the most important hea
 
 ### Xinyi Wang (export to PDF)
 * Xinyi piped the nmap result to PDF
+The python program requires a filename input.
+Do the following 
+```
+python conver2PDF.py YOUR_NMAP_RESULT_FILE_NAME
+```
+The program will parse the input from the nmap result file and output it to a pdf file called scanOutput
