@@ -9,10 +9,10 @@ snmpwalk -v1 -c public <ip_address>
 
 If the console output from snmpwalk is `Timeout`, we will bruteforcing the snmpwalk with community string from john's password.lst.
  
-### Joel Henning
+### Joel Henning (finger/nmap)
 * Joel did finger and nmap tool
 
-### Jeffrey Li
+### Jeffrey Li (nmap parser/export to 
 * Jefferey piped files to HTML and parsed the data input
 
 ### Xinyi Wang
