@@ -1,6 +1,8 @@
 ## Complications
 
-The complications we had during development were tool choices. For example, many python tools can generate pdf and few of them are well documented. Many have different issues, i.e. PyPdf is incompatible with python3, ReportLab does not recognize escaped characters. Other complications in pdf creation are pdf formatting and a little difficult to control the text position.
+During the development and testing phases of our network tool, we ran across a series of rather tedious problems. Due to the version of nmap used as well as the inherent formatting of the scan’s output, the formats weren’t always consistent and required manually parsing for specific headers of the scan as well as possible unique cases such as possible timeouts or error warnings. When working with thorough and complete nmap scans, we noticed that our parsers were consistently breaking. Because many of our export tools required comma delimited input files (csv files), this made the nmap output particularly tricky to work with considering there were extra commas scattered throughout the result set. 
+
+There were other issues regarding the export tools we used. Most of the initial tools we considered using that were better documented and had more community support were only supported by python3. With ReportLab, we had significant problems in getting the PDF to export correctly and the formatting made it difficult to control text position, sizing and other features that would have provided better usability for users.
 
 ## Recommendations
 
