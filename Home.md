@@ -12,6 +12,8 @@
     * [nmap](https://nmap.org/)
     * [snmpwalk](http://www.net-snmp.org/wiki/index.php/TUT:snmpwalk)
     * [finger](http://www.tutorialspoint.com/unix_commands/finger.htm)
+    * [hydra](http://sectools.org/tool/hydra/)
+    * [ssh](http://linux.about.com/od/commands/l/blcmdl1_ssh.htm)
 * Export Tools:
     * [CSV to HTML](http://victoriaxie.com/eng/2015/9/10/a-simple-way-to-convert-csv-data-into-a-sortable-bootstraphtml-table-using-python)
     * [pyPDF](http://pybrary.net/pyPdf/)
