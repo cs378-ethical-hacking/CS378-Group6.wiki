@@ -4,6 +4,7 @@ During the development and testing phases of our network tool, we ran across a s
 
 There were other issues regarding the export tools we used. Most of the initial tools we considered using that were better documented and had more community support were only supported by python3. With ReportLab, we had significant problems in getting the PDF to export correctly and the formatting made it difficult to control text position, sizing and other features that would have provided better usability for users.
 
+One of the biggest inherent development flaws of our tool is its inability to actively support the vast capabilities and options provided by nmap. As mentioned above, due to the varying output formats of nmap, parsing was significantly more difficult. Therefore, we actively selected some of the more important headers and hardcode them in our parser.
 ## Recommendations
 
 Possible Improvements in the future for **pdf generation**:
