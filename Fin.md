@@ -6,6 +6,8 @@ There were other issues regarding the export tools we used. Most of the initial 
 
 One of the biggest inherent development flaws of our tool is its inability to actively support the vast capabilities and options provided by nmap. As mentioned above, due to the varying output formats of nmap, parsing was significantly more difficult. Therefore, we actively selected some of the more important headers and hardcode them in our parser.
 
+One issue with using the hydra tool is that brute forcing in general can take a very long time. Even with multiple threads all running at the same time the tool can take a long time. For the demonstration the environment had to be set up so that the boxes with ssh could be broken quickly with easy passwords, however in a real network environment the hydra command could take a very long time to complete. Brute forcing is also very loud so our tool would not be the best for use in a penetration test because it could be easily detected.
+
 ## Recommendations
 One of the primary reasons for our tool is to facilitate the network mapping process by making the initial vulnerability assessment and network analysis easier. Through this development and automation process, we were forced to remove some of the functionalities of some of the command line tools. Therefore, we’d like to expand on the capabilities provided by these tools and utilize the various options/arguments provided by nmap. To tackle the expansive capabilities of nmap, the next step would be creating a GUI interface that allows users to selectively choose nmap options as well as headers/values to export. As a tool that serves to enhance usability, we understand that simply exporting and re-dumping the results is counter-intuitive.
 
