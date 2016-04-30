@@ -21,6 +21,7 @@ Step 1 required manually parsing the nmap output. Some of the most important hea
 The program basically read in everything in a specific file with input stream and write words to a pdf.
 The python program requires a filename input. If you want to create a pdf file from using our pdf convert tool, do the following 
 ```
-python conver2PDF.py YOUR_NMAP_RESULT_FILE_NAME
+python conver2PDF.py [-o] YOUR_NMAP_RESULT_FILE_NAME
 ```
-The program will parse the input from the nmap result file and output it to a pdf file called scanOutput. Your nmap result file will be ideally pure text file as the input read it in and take it as strings
+The program will parse the input from the nmap result file and output it to a pdf file called scanOutput. Your nmap result file will be ideally pure text file as the input read it in and take it as strings <br>
+The choice in the bracket is optional
