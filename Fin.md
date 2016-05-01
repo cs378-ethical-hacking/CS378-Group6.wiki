@@ -11,7 +11,7 @@ One issue with using the hydra tool is that brute forcing in general can take a 
 ## Recommendations
 One of the primary reasons for our tool is to facilitate the network mapping process by making the initial vulnerability assessment and network analysis easier. Through this development and automation process, we were forced to remove some of the functionalities of some of the command line tools. Therefore, we’d like to expand on the capabilities provided by these tools and utilize the various options/arguments provided by nmap. To tackle the expansive capabilities of nmap, the next step would be creating a GUI interface that allows users to selectively choose nmap options as well as headers/values to export. As a tool that serves to enhance usability, we understand that simply exporting and re-dumping the results is counter-intuitive.
 
-Possible Improvements in the future for **pdf generation**:
+### PDF Export
 * Not using draw string for pdf creation, which makes words "searchable"
 * Create pdfs with user preferences (i.e. add more options in command line and only create report for results satisfy the requirements)
 * Better formatted
@@ -19,5 +19,5 @@ Possible Improvements in the future for **pdf generation**:
 ### SNMP
 For our snmpwalk service, we could utilize ‘snmpget’ to retrieve data from a remote hote and obtain specific information such as the host’s name and authentication information. Due to the nature of this task, it could be easily paired and done concurrently with our current user enumeration and brute-force cracking to reduce the overall runtime. Snmp also provides the level of access of the object (such as read or read/write), therefore we could brute the community strings for `READ-WRITE`(default = private) as well as `READ-ONLY` (default=public) to assess and determine any other vulnerabilities.
 
-Others:
+### Other
 * Different argument options for the user to choose when running the script
