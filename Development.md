@@ -2,13 +2,19 @@
 Since our tasks are highly modularized, each individual members were assigned specific tasks:
 
 ### Tipparat Umrod (snmpwalk)
-After running nmap scan, an output file and a dictionary got generated. `run_services()` takes in the result dictionary and execute the instruction based on the services. In this case, if port 161, which is snmp service is open, the script will run `snmpwalk` command with community string sets to `public`.
+After running nmap scan, an output file and a dictionary got generated. `run_services()` takes in the result dictionary and execute the instruction based on the services. In this case, if the `Device type` is a router, which possibly has snmp service, the script will run `snmpwalk` command with community string sets to `public` on that ip address since public is a default community string.
 
 ```
 snmpwalk -v1 -c public <ip_address>
 ```
 
-If the console output from snmpwalk is `Timeout`, we will bruteforcing the snmpwalk with community string from john's password.lst.
+If the console output from snmpwalk is `Timeout`, then the community string will be bruce forced with John's password.lst.
+
+```
+snmpwalk -v1 -c <guessing_string> <ip_address>
+```
+
+If successful, the snmpwalk output will be saved to an output file.
  
 ### Joel Henning (finger/user enumeration/hydra cracker)
 After the nmap scan is completed, finger will be run on any box that has port 79 open. Finger will return the username of any users logged in on that specific box. The command below is run by the program with a list of the IP addresses:
