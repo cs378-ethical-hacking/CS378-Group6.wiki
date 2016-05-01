@@ -12,6 +12,17 @@ If the console output from snmpwalk is `Timeout`, we will bruteforcing the snmpw
  
 ### Joel Henning (finger/user enumeration/hydra cracker)
 * Joel did finger and nmap tool
+After the nmap scan is completed, finger will be run on any box that has port 79 open. Finger will return the username of any users logged in on that specific box. The command below is run by the program with a list of the IP addresses:
+
+```
+finger -l @<ip_address>
+```
+
+Any user names that are returned by finger running are then run with hydra to try and brute force ssh login credentials for those users. The password list used by the program is password.lst from John the Ripper which is the smaller of John's password files. Hydra is a brute forcing tool that can be used on any live service that requires a username and password login. This is to try and get access to any boxes that happen to have weak credentials to ssh in. The command to run hydra is:
+
+```
+hydra -l <username> -P <password_list> <service>://<ip_address>
+``` 
 
 ### Jeffrey Li (nmap parser/export to bootstrap table)
 Step 1 required manually parsing the nmap output. Some of the most important headers (MAC Address, device type, port services, operating system details, etc) were selected from the scan. The headers and the associated values were then added to a dictionary which was then converted and written to a `.csv` file. The file was then taken in as an argument to the `csv_to_html' script and converted into an HTML bootstrap table (provides column/feature sorting).
