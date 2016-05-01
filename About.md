@@ -16,6 +16,7 @@ Following this step, finger is run on any live box that has port 79 (finger port
 
 ### User enumeration
 As the last step, any users that are obtained from ‘finger’ are then used to try and ‘ssh’ into any boxes that have a live/open port 22 (ssh port). Informally, to do this, the tool takes the obtained users and uses hydra to try and brute-force the password using the ‘password.lst’ from the infamous John the Ripper password cracker. The command is: 
+
 _hydra -l root -P /usr/share/john/password.lst ssh://[ip]_
 
 Brute forcing ssh is the next step for our tool because it is a good way to see if any of the user names that were found with the finger tool can be used to get into any boxes. Upon sshing into a machine on the network an attacker would then try and install malicious software or put back doors in place. That's why this would be the logical next step after mapping out the network. It is also possible to provide a list of usernames or an even more robust list of passwords to try and break into ssh.
