@@ -11,7 +11,6 @@ snmpwalk -v1 -c public <ip_address>
 If the console output from snmpwalk is `Timeout`, we will bruteforcing the snmpwalk with community string from john's password.lst.
  
 ### Joel Henning (finger/user enumeration/hydra cracker)
-* Joel did finger and nmap tool
 After the nmap scan is completed, finger will be run on any box that has port 79 open. Finger will return the username of any users logged in on that specific box. The command below is run by the program with a list of the IP addresses:
 
 ```
