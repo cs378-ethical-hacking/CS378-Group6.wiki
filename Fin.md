@@ -16,10 +16,8 @@ Possible Improvements in the future for **pdf generation**:
 * Create pdfs with user preferences (i.e. add more options in command line and only create report for results satisfy the requirements)
 * Better formatted
 
-Possible Improvements in the future for **snmp**:
-* Utilize `snmpget` to access specific information, like the router's name, for faster response/processing time
-* Potentially brute forcing community string for `READ-WRITE`(default = private) in addition to `READ-ONLY` (default = public) to asses vulnerability further
-* Brute forcing concurrently between snmpwalk and user enumeration to reduce time
+* SNMP
+For our snmpwalk service, we could utilize ‘snmpget’ to retrieve data from a remote hote and obtain specific information such as the host’s name and authentication information. Due to the nature of this task, it could be easily paired and done concurrently with our current user enumeration and brute-force cracking to reduce the overall runtime. Snmp also provides the level of access of the object (such as read or read/write), therefore we could brute the community strings for `READ-WRITE`(default = private) as well as `READ-ONLY` (default=public) to assess and determine any other vulnerabilities.
 
 Others:
 * Different argument options for the user to choose when running the script
