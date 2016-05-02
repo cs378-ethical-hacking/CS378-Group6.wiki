@@ -2,7 +2,7 @@
 Since our tasks are highly modularized, each individual members were assigned specific tasks:
 
 ### Tipparat Umrod (snmpwalk)
-After running the initial nmap scan, an output file and dictionary is generated. `run_services()` then takes in the resulting dictionary and executes an instruction set based on the services requested. In this case, if the `Device type` is a router (which can potentially have an snmp service available), the script will then run an `snmpwalk` command with the community string set to `public` for that particular ip address, since `public` is a default community string. This can be demonstrated as follows:
+After running the initial nmap scan, an output file and dictionary is generated. `run_services()` then takes in the resulting dictionary and executes an instruction set based on the services requested. In this case, if the `Device type` is a router (which can potentially have an snmp service available), the script will then run an `snmpwalk` command with the community string set to `public` for that particular IP address, since `public` is a default community string. This can be demonstrated as follows:
 
 ```
 snmpwalk -v1 -c public <ip_address>
@@ -30,13 +30,15 @@ hydra -l <username> -P <password_list> <service>://<ip_address>
 ``` 
 
 ### Jeffrey Li (nmap parser/export to bootstrap table)
-Step 1 required manually parsing the nmap output. Some of the most important headers (MAC Address, device type, port services, operating system details, etc) were selected from the scan. The headers and the associated values were then added to a dictionary which was then converted and written to a `.csv` file. The file was then taken in as an argument to the `csv_to_html' script and converted into an HTML bootstrap table (provides column/feature sorting).
+Step 1 required manually parsing the nmap output. 
+
+Step 1 required manually parsing the nmap output. Some of the most important headers (MAC Address, device type, port services, operating system details, etc) were selected from the scan, while some were intentionally left out. The headers and their associated values were then added to a dictionary which was then converted and written to a `.csv` file. The file was then taken in as an argument to the `csv_to_html' script and converted into an HTML bootstrap table (provides column/feature sorting).
 
 ### Xinyi Wang (export to PDF)
-After the initial nmap scan, the scan is then exported to a generic text file. The export script takes in this file as an input stream and writes it to a PDF. The python script requires a filename input. To create a PDF file using our PDF converter tool, simple do the following:
+After the initial nmap scan (which is exported to a generic text file), the export script takes in this file as an file input stream and writes it to a PDF. To create a PDF file using our PDF converter tool, simply do the following (the script only requires a filename as input): 
 
 ```
 python conver2PDF.py [-o] YOUR_NMAP_RESULT_FILE_NAME
 ```
-The program will parse the input from the nmap result file and output it to a pdf file called scanOutput. Your nmap result file will be ideally pure text file as the input read it in and take it as strings <br>
+The program will parse the input from the nmap result file and output it to a pdf file called `scanOutput.pdf`. Your nmap result file will be ideally pure text file as the input read it in and take it as strings <br>
 The choice in the bracket is optional
