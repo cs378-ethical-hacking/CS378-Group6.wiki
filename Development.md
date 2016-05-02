@@ -2,13 +2,13 @@
 Since our tasks are highly modularized, each individual members were assigned specific tasks:
 
 ### Tipparat Umrod (snmpwalk)
-After running nmap scan, an output file and a dictionary got generated. `run_services()` takes in the result dictionary and execute the instruction based on the services. In this case, if the `Device type` is a router, which possibly has snmp service, the script will run `snmpwalk` command with community string sets to `public` on that ip address since public is a default community string.
+After running the initial nmap scan, an output file and dictionary is generated. `run_services()` then takes in the resulting dictionary and executes an instruction set based on the services requested. In this case, if the `Device type` is a router (which can potentially have an snmp service available), the script will then run an `snmpwalk` command with the community string set to `public` for that particular ip address, since `public` is a default community string. This can be demonstrated as follows:
 
 ```
 snmpwalk -v1 -c public <ip_address>
 ```
 
-If the console output from snmpwalk is `Timeout`, then the community string will be bruce forced with John's password.lst.
+If the console output from snmpwalk is `Timeout`, then the community string will be brute-forced using John the Ripper's `password.lst`.
 
 ```
 snmpwalk -v1 -c <guessing_string> <ip_address>
@@ -17,13 +17,13 @@ snmpwalk -v1 -c <guessing_string> <ip_address>
 If successful, the snmpwalk output will be saved to an output file.
  
 ### Joel Henning (finger/user enumeration/hydra cracker)
-After the nmap scan is completed, finger will be run on any box that has port 79 open. Finger will return the username of any users logged in on that specific box. The command below is run by the program with a list of the IP addresses:
+After the nmap scan is completed, `finger` will be run on any box that has port 79 open. `finger` will return the username of any users logged in on that specific box. The command below is run by the program with a list of the IP addresses:
 
 ```
 finger -l @<ip_address>
 ```
 
-Any user names that are returned by finger running are then run with hydra to try and brute force ssh login credentials for those users. The password list used by the program is password.lst from John the Ripper which is the smaller of John's password files. Hydra is a brute forcing tool that can be used on any live service that requires a username and password login. This is to try and get access to any boxes that happen to have weak credentials to ssh in. The command to run hydra is:
+Any usernames that are returned by the `finger` command are then run with hydra to try and brute-force ssh login credentials for those users. The password list used by the program is password.lst from John the Ripper which is the smaller of John's password files. Hydra is a brute forcing tool that can be used on any live service that requires a username and password login. This is to try and get access to any boxes that happen to have weak credentials to ssh in. The command to run hydra is:
 
 ```
 hydra -l <username> -P <password_list> <service>://<ip_address>
